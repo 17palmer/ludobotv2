@@ -1,0 +1,20 @@
+{
+  "currencyName": "KawaiiCoins",
+  "currencySymbol": "KC",
+  "dailyReward": 250,
+  "weeklyReward": 1500,
+  "workMin": 50,
+  "workMax": 180,
+  "workCooldownMinutes": 30,
+  "dailyCooldownHours": 24,
+  "weeklyCooldownHours": 168,
+  "maxBet": 10000,
+  "startingBalance": 500,
+  "bankEnabled": true,
+  "adminRoleIds": [],
+  "shop": [
+    { "id": "pink_badge", "name": "Insignia rosa", "price": 500, "description": "Una insignia kawaii para tu perfil." },
+    { "id": "plushie", "name": "Peluche mágico", "price": 1200, "description": "Un peluche muy adorable." },
+    { "id": "crown", "name": "Corona de sakura", "price": 5000, "description": "Una corona para la realeza kawaii." }
+  ]
+}
